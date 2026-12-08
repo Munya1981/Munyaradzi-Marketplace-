@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Munyaradzi Marketplace</title>
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+<style>
+  *{box-sizing:border-box;font-family:Arial,sans-serif}
+  body{margin:0;background:#f6f2ff;color:#222}
+  header{background:#6a1b9a;color:#fff;padding:16px;text-align:center}
+  .wrap{max-width:1000px;margin:auto;padding:12px}
+  input,select,textarea,button{padding:12px;border-radius:10px;border:1px solid #ddd;width:100%;font-size:15px;margin-bottom:8px}
+  button{background:#6a1b9a;color:#fff;border:none;cursor:pointer;font-weight:bold}
+  button:active{transform:scale(.98);opacity:.9}
+  button.secondary{background:#fff;color:#6a1b9a;border:2px solid #6a1b9a}
+  button:disabled{opacity:.6}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  .card img{width:100%;height:160px;object-fit:cover;background:#eee}
+  .card-body{padding:12px}
+  .price{font-weight:bold;font-size:18px;color:#6a1b9a}
+  .badge{display:inline-block;background:#fff3cd;padding:3px 8px;border-radius:20px;font-size:12px;margin-right:4px}
+  .badge.escrow{background:#d4edda}
+  .badge.duty{background:#f8d7da}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:12px;z-index:99}
+  .modal.open{display:flex}
+  .box{background:#fff;border-radius:16px;padding:18px;width:100%;max-width:480px;max-height:90vh;overflow:auto}
+  .steps{background:#f6f2ff;padding:10px;border-radius:10px;font-size:13px;margin:10px 0}
+  .small{font-size:13px;color:#555}
+  .row{display:flex;gap:8px} .row>*{flex:1}
+  #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:12px 16px;border-radius:20px;display:none;z-index:999
